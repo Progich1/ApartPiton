@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apart Piton — апартаменты у моря</title>
+    <link rel="stylesheet" href="StyleSheet.css" />
+</head>
+<body>
+
+    <!-- ШАПКА С НАВИГАЦИЕЙ -->
+    <header>
+        <div class="container header-inner">
+            <div class="logo">Apart <span>Piton</span></div>
+            <nav>
+                <a href="#main">Главная</a>
+                <a href="#about">О нас</a>
+                <a href="#apartments">Информация о апартаментах</a>
+                <a href="#booking">Контакты</a>
+            </nav>
+            <div class="phone">
+                <a href="tel:+79002390095">+7 (900) 239-00-95</a>
+                <span class="phone-label">Забронировать</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ГЛАВНЫЙ ЭКРАН (HERO) -->
+    <section class="hero" id="main">
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <h1>Удобное жильё <br />шаговой доступности <br /><span>от моря</span></h1>
+                <p class="address">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#2b7a8a"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" /></svg>
+                    Новороссийск, Набережная ул. Адмирала Серебрякова 27
+                </p>
+                <div class="buttons">
+                    <a href="#booking" class="btn btn-primary">Забронировать</a>
+                    <a href="#apartments" class="btn btn-outline">Смотреть номера</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="placeholder">Ждем Вас всегда!</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- РАЗДЕЛ ПРЕИМУЩЕСТВ -->
+    <section class="advantages" id="about">
+        <div class="container">
+            <h2>Почему Вам понравится у нас?</h2>
+            <div class="advantage-grid">
+                <div class="advantage-item">
+                    <span class="icon">🏖️</span>
+                    <h3>2 минуты до пляжа</h3>
+                    <p>Шаговая доступность к морю</p>
+                    <p>Вид на море: прямо из окон открывается потрясающая панорама.</p>
+                    <p>Локация ТОП: в шаговой доступности лучший пляж города, набережная для прогулок, спортзалы, десятки уютных кафе и ресторанов, с парком развлечений.</p>
+                </div>
+                <div class="advantage-item">
+                    <span class="icon">🛏️</span>
+                    <h3>Современные номера</h3>
+                    <p>Кухня: микроволновка, чайник, полный набор посуды.</p>
+                    <p>Бытовая техника: стиральная машинка, утюг, фен.</p>
+                    <p>Высокоскоростной WI-FI и ТВ.</p>
+                </div>
+                <div class="advantage-item">
+                    <span class="icon">🚗</span>
+                    <h3>Платная парковка</h3>
+                    <p>На территории комплекса</p>
+                </div>
+                <div class="advantage-item">
+                    <span class="icon">🔄</span>
+                    <h3>Гибкое бронирование</h3>
+                    <p>Заезд в любое время</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- РАЗДЕЛ НОМЕРА -->
+    <section class="apartments" id="apartments">
+        <div class="container">
+            <h2>Наши апартаменты</h2>
+            <div class="apartment-grid">
+                <div class="apartment-card">
+                    <img src="images/i (3).webp" alt="Номер как студия" style="width:100%; height:auto; margin-bottom:10px;"/>
+                    <div class="apartment-img" style="background:#9bb8c4;">Номер как студия</div>
+                    <h3>Студия</h3>
+                    <p>Уютная студия с видом на море</p>
+                    <p>50 м² вся площадь</p>
+                    <p>Огорождены стенкой</p>
+                    <p class="price">от 8 000 ₽ / сутки</p>
+                    <a href="#booking" class="btn btn-primary">Забронировать</a>
+                </div>
+             </div>
+         </div>
+    </section>
+
+    <!-- РАЗДЕЛ БРОНИРОВАНИЕ / КОНТАКТЫ -->
+    <section class="booking" id="booking">
+        <div class="container booking-inner">
+            <div class="booking-info">
+                <h2>Забронируйте отдых</h2>
+                <p><strong>Телефон:</strong> <a href="tel:+79002390095">+7 (900) 239-00-95</a></p>
+                <p><strong>Адрес:</strong> Новороссийск, Набережная ул. Адмирала Серебрякова 27</p>
+            </div>
+        </div>
+    </section>
+    <!-- ФУТЕР -->
+    <footer>
+        <div class="container footer-inner">
+            <div class="logo">Apart <span>Piton</span></div>
+            <p>© 2026 — Уютные апартаменты у моря</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

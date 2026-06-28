@@ -1,0 +1,481 @@
+/* ===== БАЗА ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background: #fafafa;
+    color: #1e2b2f;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1.8rem;
+    color: #1d5b6b;
+    text-align: center;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+}
+
+/* ===== КНОПКИ (ОРАНЖЕВЫЕ) ===== */
+.btn {
+    display: inline-block;
+    padding: 14px 36px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.btn-primary {
+    background: #ffb400;
+    color: #fff;
+}
+
+    .btn-primary:hover {
+        background: #e67e00;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(255, 140, 0, 0.4);
+    }
+
+.btn-outline {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+    box-shadow: none;
+}
+
+    .btn-outline:hover {
+        background: #fff;
+        color: #ff8c00;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(255, 255, 255, 0.3);
+    }
+
+/* ===== ШАПКА ===== */
+header {
+    background: #fff;
+    padding: 12px 0;
+    border-bottom: 1px solid #eaeaea;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(6px);
+    background: rgba(255, 255, 255, 0.92);
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #1d5b6b;
+}
+
+    .logo span {
+        color: #ff8c00;
+    }
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+    nav a {
+        text-decoration: none;
+        color: #1e2b2f;
+        font-weight: 500;
+        font-size: 1rem;
+        transition: color 0.2s;
+    }
+
+        nav a:hover {
+            color: #ff8c00;
+        }
+
+.phone {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+    .phone a {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #1d5b6b;
+        text-decoration: none;
+    }
+
+.phone-label {
+    background: #ff8c00;
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* ===== ГЕРОЙ (ОРАНЖЕВЫЙ ФОН) ===== */
+.hero {
+    padding: 70px 0 60px;
+    background: #ff8c00;
+    color: #fff;
+}
+
+.hero-inner {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1 1 320px;
+}
+
+    .hero-text h1 {
+        font-size: 3rem;
+        line-height: 1.2;
+        color: #fff;
+        font-weight: 300;
+    }
+
+        .hero-text h1 span {
+            color: #fff;
+            font-weight: 700;
+            background: rgba(0,0,0,0.1);
+            padding: 0 10px;
+            border-radius: 8px;
+        }
+
+    .hero-text .address {
+        margin: 25px 0 30px;
+        font-size: 1.1rem;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+        .hero-text .address svg {
+            flex-shrink: 0;
+        }
+
+.buttons {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.hero-image {
+    flex: 1 1 250px;
+    text-align: center;
+}
+
+.placeholder {
+    background: rgba(255,255,255,0.25);
+    color: #fff;
+    padding: 70px 20px;
+    border-radius: 28px;
+    font-size: 1.2rem;
+    font-weight: 300;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== ПРЕИМУЩЕСТВА ===== */
+.advantages {
+    padding: 70px 0;
+    background: #fff;
+}
+
+.advantage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.advantage-item {
+    background: #f5f8fa;
+    padding: 28px 20px;
+    border-radius: 24px;
+    text-align: center;
+    transition: 0.2s;
+    border: 1px solid transparent;
+}
+
+    .advantage-item:hover {
+        border-color: #ff8c00;
+        background: #fff4e6;
+    }
+
+    .advantage-item .icon {
+        font-size: 2.8rem;
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    .advantage-item h3 {
+        color: #1d5b6b;
+        font-weight: 600;
+    }
+
+    .advantage-item p {
+        color: #4d6a72;
+        font-weight: 300;
+    }
+
+/* ===== НОМЕРА ===== */
+.apartments {
+    padding: 70px 0;
+    background: #fafafa;
+}
+
+.apartment-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.apartment-card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 20px 20px 28px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+    text-align: center;
+    transition: 0.25s;
+}
+
+    .apartment-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 35px rgba(255, 140, 0, 0.12);
+    }
+
+.apartment-img {
+    height: 150px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 500;
+    font-size: 1.1rem;
+    margin-bottom: 16px;
+}
+
+.apartment-card h3 {
+    color: #1d5b6b;
+    margin-bottom: 4px;
+}
+
+.apartment-card .price {
+    font-weight: 700;
+    color: #ff8c00;
+    margin: 10px 0 16px;
+    font-size: 1.2rem;
+}
+
+/* ===== ОТЗЫВЫ ===== */
+.reviews {
+    padding: 70px 0;
+    background: #fff;
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.review-item {
+    background: #f5f8fa;
+    padding: 25px 22px;
+    border-radius: 20px;
+    border-left: 4px solid #ff8c00;
+}
+
+    .review-item .stars {
+        color: #ff8c00;
+        font-size: 1.3rem;
+        letter-spacing: 3px;
+        margin-bottom: 8px;
+    }
+
+    .review-item p {
+        font-style: italic;
+        color: #2e474d;
+        margin-bottom: 10px;
+    }
+
+    .review-item .author {
+        font-weight: 500;
+        color: #1d5b6b;
+    }
+
+/* ===== БРОНИРОВАНИЕ ===== */
+.booking {
+    padding: 70px 0;
+    background: #f5f0eb;
+}
+
+.booking-inner {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.booking-info {
+    flex: 1 1 260px;
+}
+
+    .booking-info h2 {
+        text-align: left;
+        margin-bottom: 20px;
+        color: #1d5b6b;
+    }
+
+    .booking-info p {
+        margin: 12px 0;
+        font-size: 1.05rem;
+    }
+
+    .booking-info a {
+        color: #ff8c00;
+        text-decoration: none;
+    }
+
+        .booking-info a:hover {
+            text-decoration: underline;
+        }
+
+.booking-form {
+    flex: 1 1 320px;
+    background: #fff;
+    padding: 35px 30px;
+    border-radius: 28px;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.04);
+}
+
+    .booking-form h3 {
+        margin-bottom: 20px;
+        color: #1d5b6b;
+        font-weight: 400;
+        font-size: 1.6rem;
+    }
+
+    .booking-form input,
+    .booking-form textarea {
+        width: 100%;
+        padding: 14px 18px;
+        margin-bottom: 16px;
+        border: 1px solid #dce6ea;
+        border-radius: 50px;
+        font-size: 1rem;
+        font-family: inherit;
+        background: #fafbfc;
+        transition: border 0.2s;
+    }
+
+        .booking-form input:focus,
+        .booking-form textarea:focus {
+            outline: none;
+            border-color: #ff8c00;
+        }
+
+    .booking-form textarea {
+        border-radius: 24px;
+        min-height: 100px;
+        resize: vertical;
+    }
+
+    .booking-form .btn {
+        width: 100%;
+        padding: 16px;
+        font-size: 1.1rem;
+    }
+
+/* ===== ФУТЕР ===== */
+footer {
+    background: #1d2f35;
+    color: #b5cdd4;
+    padding: 30px 0;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+footer .logo {
+    color: #b5cdd4;
+}
+
+    footer .logo span {
+        color: #ff8c00;
+    }
+
+/* ===== АДАПТИВ ===== */
+@media (max-width: 768px) {
+    .header-inner {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .phone {
+        justify-content: center;
+    }
+
+    .hero-text h1 {
+        font-size: 2.4rem;
+    }
+
+    .hero-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .booking-inner {
+        flex-direction: column;
+    }
+
+    .booking-info h2 {
+        text-align: center;
+    }
+}
+
